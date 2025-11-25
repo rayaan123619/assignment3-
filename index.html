@@ -1,0 +1,56 @@
+<!-- index.html -->
+<!Doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Responsive Quiz App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<main class="container">
+<!-- Home / Start Screen -->
+<section id="home-screen" class="screen center">
+<h1>Welcome to the Quiz</h1>
+<p>Test your knowledge — 5 quick questions.</p>
+
+<!-- ❌ Removed the Live App (GitHub Pages) button -->
+
+<button id="start-btn" class="btn primary">Start Quiz</button>
+</section>
+
+
+<!-- Quiz Screen -->
+<section id="quiz-screen" class="screen hidden">
+<div class="quiz-header">
+<h2 id="category">General Knowledge</h2>
+<div id="progress">Question <span id="qnum">1</span> / <span id="total">5</span></div>
+</div>
+
+<div id="question-card" class="card">
+<p id="question">Question text</p>
+<div id="answers" class="answers"></div>
+<div id="feedback" class="feedback"></div>
+</div>
+
+<div class="quiz-footer">
+<button id="next-btn" class="btn" disabled>Next</button>
+</div>
+</section>
+
+<!-- Result Screen -->
+<section id="result-screen" class="screen hidden center">
+<h2 id="result-title">Your Result</h2>
+<p id="score-text">You scored 0 / 5</p>
+<p id="final-message"></p>
+<div class="result-actions">
+<button id="retry-btn" class="btn">Retry</button>
+<a id="home-btn" class="btn ghost" href="#">Home</a>
+</div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
